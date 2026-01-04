@@ -1,0 +1,10 @@
+# python / venv
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
+
+# dataset (don’t push all frames)
+data/frames/
